@@ -1,5 +1,5 @@
-Welcome to the 20231123-What-the-Hack-DevOps-with-GitHub wiki!
-What are gists
+# Welcome to the 20231123-What-the-Hack-DevOps-with-GitHub wiki!
+## What are gists
 Now that we have a good understanding of repositories, we can review gists. Similarly to repositories, gists are a simplified way to share code snippets with others.
 
 Every gist is a Git repository, which you can fork and clone and can be either public or secret.
@@ -10,7 +10,7 @@ Conversely, secret gists are not searchable, but they aren’t entirely private.
 
 To learn more about gists see the linked article in our Resources section at the end of this module titled, Creating Gists.
 
-What are wikis?
+## What are wikis?
 Every repository on GitHub.com comes equipped with a section for hosting documentation, called a wiki.
 
 You can use your repository's wiki to share long-form content about your project, such as how to use it, how you designed it, or its core principles.
@@ -19,9 +19,9 @@ While a README file quickly tells what your project can do, you can use a wiki t
 
 It’s worth a reminder that if your repository is private only people who have at least read access to your repository will have access to your wiki.
 
-Next unit: Components of the GitHub flow
+### Next unit: Components of the GitHub flow
 
-What is GitHub?
+# What is GitHub?
 Completed
 100 XP
 8 minutes
